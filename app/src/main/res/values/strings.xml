@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Анкета пользователя</string>
+    
+    <!-- Поля анкеты -->
+    <string name="name_hint">Введите ваше имя</string>
+    <string name="name_label">Имя</string>
+    <string name="age_label">Возраст</string>
+    <string name="age_hint">Введите возраст</string>
+    <string name="gender_label">Пол</string>
+    <string name="gender_male">Мужской</string>
+    <string name="gender_female">Женский</string>
+    <string name="newsletter_label">Хочу получать новости</string>
+    <string name="submit_button">Отправить</string>
+    
+    <!-- Ошибки валидации -->
+    <string name="name_required">Имя обязательно для заполнения</string>
+    <string name="age_required">Возраст обязателен для заполнения</string>
+    <string name="age_invalid">Введите корректный возраст (1-100)</string>
+    
+    <!-- Результат -->
+    <string name="result_title">Результат анкеты</string>
+    <string name="result_name">Имя: %s</string>
+    <string name="result_age">Возраст: %d</string>
+    <string name="result_gender_male">Пол: Мужской</string>
+    <string name="result_gender_female">Пол: Женский</string>
+    <string name="result_newsletter_yes">Подписка: да ✅</string>
+    <string name="result_newsletter_no">Подписка: нет</string>
+</resources>
